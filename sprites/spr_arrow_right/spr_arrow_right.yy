@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Morga",
-    "path":"Morga.yyp",
+    "name":"Craft",
+    "path":"folders/Sprites/Morga/Craft.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

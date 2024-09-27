@@ -8,7 +8,7 @@ if (!chao) {
 }
 
 switch (estado) {
-	
+	 
 	case "parado": {
 		if (sprite_index != sp_cogumelo_idle) {
 			image_index = 0;

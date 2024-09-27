@@ -1,18 +1,22 @@
 {
   "$GMObject":"",
-  "%Name":"obj_bolafogo",
+  "%Name":"obj_base_projetio",
   "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":2,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_bolafogo",
+  "name":"obj_base_projetio",
   "overriddenProperties":[],
   "parent":{
     "name":"Habilidades",
     "path":"folders/Objetos/Habilidades.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_dano_projetio",
+    "path":"objects/obj_dano_projetio/obj_dano_projetio.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

@@ -4,4 +4,4 @@
 // Inherit the parent event
 event_inherited();
 
-draw_text(30, 30, life_atual);
+draw_text(x, y-50, life_atual);

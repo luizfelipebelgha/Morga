@@ -1,6 +1,6 @@
 #region Controles
 
-var right, left, jump, attack, dash, craft, armazenar;
+var right, left, jump, attack, dash, craft, armazenar; //Variaveis de controle
 var chao = place_meeting(x, y + 1, obj_wall); // Verifica se há colisão com o objeto de chão
 
 right = keyboard_check(vk_right) or gamepad_axis_value(global.gamepad_id, gp_axislh) > AXIS_DEADZONE; // Direita
@@ -323,17 +323,16 @@ break;
         if (check_magic_sequence(fire_ball_sequence) && confirmar) {
             show_debug_message("Craft: Bola de Fogo!");
             current_sequence = []; // Reseta a sequência após criar a magia
-            instance_create_layer(x, y, "Instances", obj_bolafogo);
+            instance_create_layer(x + sprite_width/3, y - sprite_height/60, layer, obj_base_projetio);
         } 
-        else if (check_magic_sequence(fire_ball_sequence) && armazenar) {
-            // Armazenar magia, respeitando o limite de 2
-            if (array_length(magias_armazenadas) >= 2) {
+        else if (check_magic_sequence(fire_ball_sequence) && armazenar) { // Armazenar magia
+            if (array_length(magias_armazenadas) >= 2) { //Aplicando o limite de 2 magias armazenadas
                 array_shift(magias_armazenadas); // Remove a magia mais antiga
                 show_debug_message("Removida a magia mais antiga.");
             }
-            array_push(magias_armazenadas, "Bola de Fogo");
+            array_push(magias_armazenadas, "Bola de Fogo"); // indicando a magia armazenada
             show_debug_message("Magia armazenada: Bola de Fogo");
-            current_sequence = [];
+            current_sequence = []; // resetando a sequencia antiga
         }
         else if (check_magic_sequence(water_ball_sequence) && confirmar) {
             show_debug_message("Craft: Bola de Água!");
@@ -393,7 +392,7 @@ break;
 
 	    // Comparação corrigida para usar "=="
 	    if (magia == "Bola de Fogo") {
-	        instance_create_layer(x, y, "Instances", obj_bolafogo);
+		   instance_create_layer(x + sprite_width/3, y - sprite_height/60, layer, obj_base_projetio);
 	    } else if (magia == "Bola de Água") {
 	        instance_create_layer(x, y, "Instances", obj_bolaagua); // Certifique-se de ter o objeto "obj_bolaagua"
 	    }

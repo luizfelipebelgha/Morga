@@ -9,8 +9,8 @@
   "name":"obj_barra_de_craft",
   "overriddenProperties":[],
   "parent":{
-    "name":"Morga",
-    "path":"Morga.yyp",
+    "name":"Habilidades",
+    "path":"folders/Objetos/Habilidades.yy",
   },
   "parentObjectId":null,
   "persistent":false,

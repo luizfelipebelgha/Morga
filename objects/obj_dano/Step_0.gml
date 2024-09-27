@@ -13,7 +13,7 @@ if (outro)
 		outro.estado = "hit";
 		outro.image_index = 0;
 		outro.life_atual -= dano;
-		instance_destroy();
+		instance_destroy(); 
 		}
 	}
-}
+} 
