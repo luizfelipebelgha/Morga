@@ -1,7 +1,7 @@
 // Verificar se a variável current_sequence existe no obj_player
 if (variable_instance_exists(obj_player, "current_sequence") && is_array(obj_player.current_sequence)) {
     // Coordenadas iniciais para desenhar as setas
-    var start_x = x-60;
+    var start_x = x-40;
     var start_y = y;
 
     // Definir a distância entre as setas

@@ -10,10 +10,10 @@ if (outro)
 	{	
 		if (outro.life_atual > 0)
 		{
-		outro.estado = "hit";
-		outro.image_index = 0;
-		outro.life_atual -= dano;
-		instance_destroy(); 
+			outro.estado = "hit";
+			outro.image_index = 0;
+			outro.life_atual -= dano;
+			instance_destroy(); 
 		}
 	}
 } 

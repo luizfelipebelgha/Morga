@@ -10,8 +10,8 @@
   "name":"obj_base_projetio",
   "overriddenProperties":[],
   "parent":{
-    "name":"Habilidades",
-    "path":"folders/Objetos/Habilidades.yy",
+    "name":"MAGIAS",
+    "path":"folders/Objetos/MAGIAS.yy",
   },
   "parentObjectId":{
     "name":"obj_dano_projetio",

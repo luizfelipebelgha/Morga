@@ -1,9 +1,9 @@
 // troca de lados 
 
 if (hspd > 0) {
-    image_xscale = 0.6;
+    image_xscale = 0.5;
 } else if (hspd < 0) {
-    image_xscale = -0.6;
+    image_xscale = -0.5;
 }
 
 // Exibir estado

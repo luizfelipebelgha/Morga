@@ -9,8 +9,8 @@
   "name":"obj_barra_de_craft",
   "overriddenProperties":[],
   "parent":{
-    "name":"Habilidades",
-    "path":"folders/Objetos/Habilidades.yy",
+    "name":"MAGIAS",
+    "path":"folders/Objetos/MAGIAS.yy",
   },
   "parentObjectId":null,
   "persistent":false,

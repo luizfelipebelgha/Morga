@@ -1,0 +1,4 @@
+- Trocar os placeholders
+- Consertar os bugs de colisao
+- Pensar numa magia de cura eficiente
+- Trocar a magia da bolha saltitante
