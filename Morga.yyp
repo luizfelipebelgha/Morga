@@ -57,6 +57,7 @@
     {"id":{"name":"obj_fumaca_cogu","path":"objects/obj_fumaca_cogu/obj_fumaca_cogu.yy",},},
     {"id":{"name":"obj_granada_de_fogo","path":"objects/obj_granada_de_fogo/obj_granada_de_fogo.yy",},},
     {"id":{"name":"obj_heal","path":"objects/obj_heal/obj_heal.yy",},},
+    {"id":{"name":"obj_hud","path":"objects/obj_hud/obj_hud.yy",},},
     {"id":{"name":"obj_input_controller","path":"objects/obj_input_controller/obj_input_controller.yy",},},
     {"id":{"name":"obj_orbe_cogu","path":"objects/obj_orbe_cogu/obj_orbe_cogu.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},

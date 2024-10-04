@@ -1,4 +1,5 @@
-- Trocar os placeholders
+- Trocar os placeholders - fazendo 
 - Consertar os bugs de colisao
-- Pensar numa magia de cura eficiente
-- Trocar a magia da bolha saltitante
+- Pensar numa magia de cura eficiente - feito
+- Trocar a magia da bolha saltitante - Modificar
+- Fazer o Hud do jogo 

@@ -52,16 +52,12 @@ switch (estado) {
 #region Hit
 
 case "hit":
-    
+ 
 	// Aplicar impulso para trás
-    hspeed = -5 * image_xscale; // Ajuste este valor conforme necessário para a força do impulso
+	hspeed = -5 * image_xscale; // Ajuste este valor conforme necessário para a força do impulso
     vspeed = -3; // Velocidade vertical inicial para criar um pequeno salto
     sprite_index = spr_dash;
     hspd_max = 0;
-	if pode_levar_dano {
-		life_atual --;
-		pode_levar_dano = false;
-	}
 	double_jump = false;
 
     // Verificar se o timer de hit ainda está ativo
@@ -75,6 +71,7 @@ case "hit":
         vspeed = 0; // Parar a movimentação vertical
         hspd_max = 10;
 		pode_levar_dano = true;
+		double_jump = false;
 		
 		
     } else {
@@ -322,7 +319,7 @@ break;
         break;
 		
 		#endregion
- 
+
 #region Craft
 
 case "craft":
@@ -431,26 +428,25 @@ case "craft":
 		
 		#endregion
 
-	/* #region Sobrecura/Cura perseg
+	// #region Sobrecura/Cura perseg
 	
-    } else if (check_magic_sequence(heal_sequence) && confirmar) {
-        show_debug_message("Craft: Sobrecura!");
-        current_sequence = [];
-		cura_total = 4;  // Definindo o valor total da cura que queremos
-        cura_perseg = 0.2;  // Definindo a quantidade de cura por tick
-        alarm[3] = 5;  // Definindo um alarme para acionar a cura em intervalos
+    //} else if (check_magic_sequence(heal_sequence) && confirmar) {
+    //    show_debug_message("Craft: Sobrecura!");
+    //    current_sequence = [];
+	//	cura_total = 4;  // Definindo o valor total da cura que queremos
+    //    cura_perseg = 0.2;  // Definindo a quantidade de cura por tick
+    //    alarm[3] = 5;  // Definindo um alarme para acionar a cura em intervalos
 		
-    } else if (check_magic_sequence(heal_sequence) && armazenar) {
-        if (array_length(magias_armazenadas) >= 2) {
-            array_shift(magias_armazenadas);
-            show_debug_message("Removida a magia mais antiga.");
-    }
-        array_push(magias_armazenadas, "Cura instantânea");
-        show_debug_message("Magia armazenada: Cura instantânea");
-        current_sequence = [];
-    }
+    //} else if (check_magic_sequence(heal_sequence) && armazenar) {
+    //    if (array_length(magias_armazenadas) >= 2) {
+    //        array_shift(magias_armazenadas);
+    //        show_debug_message("Removida a magia mais antiga.");
+    //}
+    //    array_push(magias_armazenadas, "Cura instantânea");
+    //    show_debug_message("Magia armazenada: Cura instantânea");
+    //    current_sequence = [];
 	
-	#endregion */
+	//#endregion 
 	
 	#region Barreira/Barreira instantanea
 	
@@ -458,8 +454,13 @@ case "craft":
 	} else if (check_magic_sequence(barreira_sequence) && confirmar) {
         show_debug_message("Craft: Barreira");
         current_sequence = []; // Reseta a sequência após criar a magia
-        instance_create_layer(x + sprite_width / 3, y - sprite_height / 2, layer, obj_barreira);
-		pode_levar_dano = false;
+        instance_create_layer(x, y-100, layer, obj_barreira);
+		com_barreira = true;
+			
+			if (com_barreira) {
+				pode_levar_dano = false;
+				alarm [4] = 200;
+			}
     
 	} else if (check_magic_sequence(barreira_sequence) && armazenar) {
         if (array_length(magias_armazenadas) >= 2) { // Limite de 2 magias armazenadas
@@ -502,32 +503,37 @@ case "craft":
     break;
 
 #endregion
-
+ 
 }
-
-#endregion
 
 #region Mecanicas 
 
 #region Tambor de Magias
+
 if (pode_magia && array_length(magias_armazenadas) > 0 && estado != "craft" && armazenar) {
-    var magia = array_pop(magias_armazenadas);
+    var magia = array_pop(magias_armazenadas); // Remove a última magia armazenada
     show_debug_message("Usando magia armazenada: " + magia);
 
-    pode_magia = false;
-    alarm[2] = 10; // Define um cooldown
+    pode_magia = false; // Impede o uso de magia até o cooldown
+    alarm[2] = 10; // Define um cooldown de 10 passos
 
     if (magia == "Bola de Fogo") {
         instance_create_layer(x + sprite_width / 3, y - sprite_height / 1.5, layer, obj_granada_de_fogo);
     } else if (magia == "Bola de Água") {
         instance_create_layer(x + sprite_width / 3, y - sprite_height / 1.5, layer, obj_bolha_saltitante);
-   /* } else if (magia == "Cura instantânea") {
-		instance_create_layer(x + sprite_width / 3, y - sprite_height / 2, layer, obj_heal); */
-	} else if (magia == "Barreira instantânea") {
-		// Implementar barreira
-    }
-
+    } else if (magia == "Barreira instantanea") {
+        instance_create_layer(x, y - 100, layer, obj_barreira);
+		com_barreira = true;
+		if (com_barreira) {
+			alarm [4] = 10;
+		}
+    //}	else if (magia == "Cura instantânea") {
+    //    hspd_max = 25;
+	//}
+	}
 }
+
+
 
 #endregion
 
@@ -538,9 +544,19 @@ if (life_atual <= 0) {
     // Adicione lógica para quando a vida chegar a zero
 }
 
+	if (pode_levar_dano && estado = "hit") {
+		life_atual--
+		pode_levar_dano = false;
+	}
+
+#endregion
+
+#region Mana
+
+
+
 #endregion
 
 #endregion
 
-
-
+#endregion

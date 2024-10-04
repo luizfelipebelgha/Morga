@@ -36,4 +36,7 @@ cura_perseg = 1;
 cura_total = 4;
 
 estado_sobrecura = false;
+
 pode_levar_dano = true;
+
+com_barreira = false;
