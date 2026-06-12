@@ -68,6 +68,7 @@
     {"id":{"name":"obj_orbe_cogu","path":"objects/obj_orbe_cogu/obj_orbe_cogu.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"obj_wall","path":"objects/obj_wall/obj_wall.yy",},},
+    {"id":{"name":"Object23","path":"objects/Object23/Object23.yy",},},
     {"id":{"name":"Fundo","path":"rooms/Fundo/Fundo.yy",},},
     {"id":{"name":"approach","path":"scripts/approach/approach.yy",},},
     {"id":{"name":"functions","path":"scripts/functions/functions.yy",},},

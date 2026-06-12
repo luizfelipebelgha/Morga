@@ -38,6 +38,7 @@
     {"name":"obj_granada_de_fogo","order":3,"path":"objects/obj_granada_de_fogo/obj_granada_de_fogo.yy",},
     {"name":"obj_heal","order":6,"path":"objects/obj_heal/obj_heal.yy",},
     {"name":"obj_input_controller","order":5,"path":"objects/obj_input_controller/obj_input_controller.yy",},
+    {"name":"Object23","order":8,"path":"objects/Object23/Object23.yy",},
     {"name":"approach","order":1,"path":"scripts/approach/approach.yy",},
     {"name":"functions","order":3,"path":"scripts/functions/functions.yy",},
     {"name":"background_layer_1","order":1,"path":"sprites/background_layer_1/background_layer_1.yy",},
