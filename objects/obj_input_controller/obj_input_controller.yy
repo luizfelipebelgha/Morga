@@ -9,8 +9,8 @@
   "name":"obj_input_controller",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objetos",
-    "path":"folders/Objetos.yy",
+    "name":"Entidades e mecanica",
+    "path":"folders/Objetos/Entidades e mecanica.yy",
   },
   "parentObjectId":null,
   "persistent":false,

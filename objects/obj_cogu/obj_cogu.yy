@@ -15,8 +15,8 @@
     "path":"folders/Objetos/Inimigos.yy",
   },
   "parentObjectId":{
-    "name":"Obj_entidade",
-    "path":"objects/Obj_entidade/Obj_entidade.yy",
+    "name":"obj_entidade",
+    "path":"objects/obj_entidade/obj_entidade.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

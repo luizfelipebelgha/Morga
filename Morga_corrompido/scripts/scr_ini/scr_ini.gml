@@ -1,0 +1,4 @@
+#macro GRAVIDADE .8
+
+#macro AXIS_DEADZONE 0.25
+

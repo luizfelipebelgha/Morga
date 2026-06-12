@@ -1,8 +1,8 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"spr_craft",
   "bboxMode":2,
-  "bbox_bottom":482,
+  "bbox_bottom":478,
   "bbox_left":196,
   "bbox_right":295,
   "bbox_top":208,
@@ -12,7 +12,7 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"838b1f9d-85c8-45bb-9d35-483151041843","name":"838b1f9d-85c8-45bb-9d35-483151041843","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"838b1f9d-85c8-45bb-9d35-483151041843","name":"838b1f9d-85c8-45bb-9d35-483151041843","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -32,7 +32,7 @@
   "resourceType":"GMSprite",
   "resourceVersion":"2.0",
   "sequence":{
-    "$GMSequence":"",
+    "$GMSequence":"v1",
     "%Name":"spr_craft",
     "autoRecord":true,
     "backdropHeight":768,

@@ -1,6 +1,6 @@
 event_inherited();
 
-dano = 3 // Dano no inimigo
+dano = 4 // Dano no inimigo
 
 // Inicializa a contagem de colisões com a parede
 colisoes_parede = 0;

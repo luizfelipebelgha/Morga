@@ -4,7 +4,7 @@
 // Inherit the parent event
 event_inherited();
 
-dano = 4 // Dano no inimigo
+dano = 3 // Dano no inimigo
 
 // Inicializa a variável de controle
 dano_aplicado = false;

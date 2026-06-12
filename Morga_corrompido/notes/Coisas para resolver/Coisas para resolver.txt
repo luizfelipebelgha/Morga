@@ -1,0 +1,7 @@
+- Trocar os placeholders - fazendo 
+- Consertar os bugs de colisao - Quase pronto
+- Pensar numa magia de cura eficiente - feito
+- Trocar a magia da bolha saltitante - feito
+- Fazer o Hud do jogo - Polimento
+- trocar a magia de barreira craft, fazer como fosse a biblia do castlevania na hora para barreira que dar dano - pra fazer depois
+- Fazer o tempo de invencibilidade depois de tomar hit - okay

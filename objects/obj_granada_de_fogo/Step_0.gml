@@ -1,7 +1,6 @@
-
 // Evento Step do objeto
 
-var outro = instance_place(x, y, Obj_entidade);
+var outro = instance_place(x, y, obj_entidade);
 
 // Atualiza a posição horizontal
 x += vel_x;

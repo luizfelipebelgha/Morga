@@ -1,6 +1,6 @@
 
 // Encontra o objeto na posição atual
-var outro = instance_place(x, y, Obj_entidade);
+var outro = instance_place(x, y, obj_entidade);
 
 // Se estiver colidindo com outro objeto e ainda não causou dano
 if (outro && !dano_aplicado) {
@@ -12,9 +12,4 @@ if (outro && !dano_aplicado) {
             dano_aplicado = true;
         }
     }
-}
-
-// Verifica se a animação atual terminou
-if (image_index >= image_number - 1) {
-    instance_destroy();
 }

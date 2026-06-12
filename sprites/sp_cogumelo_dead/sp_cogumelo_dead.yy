@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"sp_cogumelo_dead",
   "bboxMode":0,
   "bbox_bottom":485,
@@ -12,8 +12,8 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"0edda3cc-f1df-4d1d-92cb-2e343f700ed7","name":"0edda3cc-f1df-4d1d-92cb-2e343f700ed7","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"f62b38ba-93f7-43a4-b7e1-8b66d0301dc9","name":"f62b38ba-93f7-43a4-b7e1-8b66d0301dc9","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"0edda3cc-f1df-4d1d-92cb-2e343f700ed7","name":"0edda3cc-f1df-4d1d-92cb-2e343f700ed7","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"f62b38ba-93f7-43a4-b7e1-8b66d0301dc9","name":"f62b38ba-93f7-43a4-b7e1-8b66d0301dc9","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -33,7 +33,7 @@
   "resourceType":"GMSprite",
   "resourceVersion":"2.0",
   "sequence":{
-    "$GMSequence":"",
+    "$GMSequence":"v1",
     "%Name":"sp_cogumelo_dead",
     "autoRecord":true,
     "backdropHeight":768,

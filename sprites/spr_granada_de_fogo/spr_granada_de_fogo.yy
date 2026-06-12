@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"spr_granada_de_fogo",
   "bboxMode":0,
   "bbox_bottom":97,
@@ -12,7 +12,7 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"ebe21c1b-a916-478e-b6eb-7e85ae4dcf76","name":"ebe21c1b-a916-478e-b6eb-7e85ae4dcf76","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"ebe21c1b-a916-478e-b6eb-7e85ae4dcf76","name":"ebe21c1b-a916-478e-b6eb-7e85ae4dcf76","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -32,7 +32,7 @@
   "resourceType":"GMSprite",
   "resourceVersion":"2.0",
   "sequence":{
-    "$GMSequence":"",
+    "$GMSequence":"v1",
     "%Name":"spr_granada_de_fogo",
     "autoRecord":true,
     "backdropHeight":768,

@@ -10,7 +10,7 @@ vspd_max = 1;
 massa = 1;
 ataque = 1;
 
-mostra_estado = false;
+mostra_estado = true;
 img_spd = 45;
 
 estado = "parado";

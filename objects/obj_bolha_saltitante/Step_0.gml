@@ -50,3 +50,5 @@ if (place_meeting(x, y, obj_wall)) {
         vel_y = 0;
     }
 }
+
+saiu_da_tela();

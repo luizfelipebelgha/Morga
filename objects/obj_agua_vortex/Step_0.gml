@@ -1,6 +1,6 @@
 
 // Encontra o objeto na posição atual
-var outro = instance_place(x, y, Obj_entidade);
+var outro = instance_place(x, y, obj_entidade);
 
 // Se estiver colidindo com outro objeto e ainda não causou dano
 if (outro) {

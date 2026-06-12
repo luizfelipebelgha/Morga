@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"sp_melee",
   "bboxMode":2,
   "bbox_bottom":447,
@@ -12,11 +12,11 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"32b02f2a-4722-4bb3-91b4-0e623e113259","name":"32b02f2a-4722-4bb3-91b4-0e623e113259","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"debeba3f-97be-4053-a85b-c8d5c52a09c9","name":"debeba3f-97be-4053-a85b-c8d5c52a09c9","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"3ff414a4-972c-472b-a33a-816d7d5c7016","name":"3ff414a4-972c-472b-a33a-816d7d5c7016","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"4249ee8a-d0e1-4a84-b5a2-4375aee48446","name":"4249ee8a-d0e1-4a84-b5a2-4375aee48446","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"65c59479-7f6c-4c39-a4a3-e27c69bc9e6d","name":"65c59479-7f6c-4c39-a4a3-e27c69bc9e6d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"32b02f2a-4722-4bb3-91b4-0e623e113259","name":"32b02f2a-4722-4bb3-91b4-0e623e113259","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"debeba3f-97be-4053-a85b-c8d5c52a09c9","name":"debeba3f-97be-4053-a85b-c8d5c52a09c9","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"3ff414a4-972c-472b-a33a-816d7d5c7016","name":"3ff414a4-972c-472b-a33a-816d7d5c7016","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"4249ee8a-d0e1-4a84-b5a2-4375aee48446","name":"4249ee8a-d0e1-4a84-b5a2-4375aee48446","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"65c59479-7f6c-4c39-a4a3-e27c69bc9e6d","name":"65c59479-7f6c-4c39-a4a3-e27c69bc9e6d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -36,7 +36,7 @@
   "resourceType":"GMSprite",
   "resourceVersion":"2.0",
   "sequence":{
-    "$GMSequence":"",
+    "$GMSequence":"v1",
     "%Name":"sp_melee",
     "autoRecord":true,
     "backdropHeight":768,

@@ -16,8 +16,8 @@ if (instance_exists(obj_player)) {
     vel_x = delta_x / _passos; // Velocidade horizontal necessária
 
     // Calcular a altura máxima que o projétil deve alcançar
-    var altura_maxima = 200; // Altura máxima que o projétil deve atingir
-    var altura_desejada = altura_maxima - delta_y; // Altura que o projétil deve atingir
+    var altura_maxima = 100; // Altura máxima que o projétil deve atingir
+    var altura_desejada = altura_maxima; // Altura que o projétil deve atingir
 
     // Calcular a velocidade vertical inicial
     vel_y = (altura_desejada / _passos) - (0.5 * gravidade * _passos); // Ajuste considerando a gravidade
